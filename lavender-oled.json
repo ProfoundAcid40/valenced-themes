@@ -8,18 +8,19 @@
 		"ACTIVITY_TIMEBAR_PROGRESS_BACKGROUND": ["", "", "#a589ef"],
 		"BACKGROUND_BRAND": ["", "", "#a589ef"],
 		"CHECKBOX_BACKGROUND_SELECTED_DEFAULT": ["", "", "#a589ef"],
-		"CONTROL_PRIMARY_BACKGROUND_DEFAULT": ["", "", "#a589ef"],
+		"CONTROL_PRIMARY_BACKGROUND_DEFAULT": ["", "", "#7d67b7"],
 		"INPUT_BORDER_ACTIVE": ["", "", "#a589ef"],
 		"MOBILE_ACTIONSHEET_BACKGROUND": ["", "", "#000000"],
 		"REDESIGN_INPUT_CONTROL_SELECTED": ["", "", "#a589ef"],
 		"SWITCH_BACKGROUND_SELECTED_DEFAULT": ["", "", "#a589ef"],
 		"TEXT_BRAND": ["", "", "#b3a2fc"],
-		"TEXT_LINK": ["", "", "#b3a2fc"],
+		"TEXT_LINK": ["", "", "#2781e7"],
 		"TOGGLEBUTTON_BORDER_ACTIVE": ["", "", "#b3a2fcd6"],
 		"TOGGLEBUTTON_BORDER_SELECTED": ["", "", "#b3a2fc"]
 	},
 	"rawColors": {
-		"BLUE_NEW_45": "#a589ef"
+		"BLUE_NEW_45": "#a589ef",
+		"BRAND_560": "#a589ef"
 	},
 	"spec": 2
 }
