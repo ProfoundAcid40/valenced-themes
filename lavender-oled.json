@@ -30,7 +30,7 @@
 		"TEXT_BRAND": ["", "", "#b3a2fc"],
 		"TEXT_DEFAULT": ["", "", "#efeff1"],
 		"TEXT_FEEDBACK_POSITIVE": ["", "", "#5eb479"],
-		"TEXT_LINK": ["", "", "#b3a2fc"],
+		"TEXT_LINK": ["", "", "#4d96ee"],
 		"TEXT_MUTED": ["", "", "#96979e"],
 		"TEXT_STRONG": ["", "", "#fbfbfb"],
 		"TEXT_SUBTLE": ["", "", "#abacb2"],
@@ -39,6 +39,7 @@
 		"USER_PROFILE_ABOUT_ME_HEADING_TEXT": ["", "", "#fbfbfb"]
 	},
 	"rawColors": {
+		"BLUE_NEW_45": "#3686e5",
 		"NEUTRAL_12": "#fbfbfb"
 	},
 	"spec": 2
