@@ -6,22 +6,41 @@
 	],
 	"semanticColors": {
 		"ACTIVITY_TIMEBAR_PROGRESS_BACKGROUND": ["", "", "#a589ef"],
-		"BACKGROUND_BRAND": ["", "", "#a589ef"],
+		"BACKGROUND_BRAND": ["", "", "#957bdc"],
+		"BORDER_SUBTLE": ["", "", "#97979f1f"],
+		"CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT": ["", "", "#abacb2"],
+		"CHAT_INPUT_ICON_DEFAULT_TINT": ["", "", "#abacb2"],
 		"CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND": ["", "", "#a589ef"],
 		"CHECKBOX_BACKGROUND_SELECTED_DEFAULT": ["", "", "#a589ef"],
 		"CONTROL_PRIMARY_BACKGROUND_ACTIVE": ["", "", "#715da7"],
-		"CONTROL_PRIMARY_BACKGROUND_DEFAULT": ["", "", "#977fd8"],
+		"CONTROL_PRIMARY_BACKGROUND_DEFAULT": ["", "", "#9179d1"],
+		"CONTROL_SECONDARY_TEXT_DEFAULT": ["", "", "#fbfbfb"],
 		"INPUT_BORDER_ACTIVE": ["", "", "#a589ef"],
+		"INPUT_ICON_DEFAULT": ["", "", "#abacb2"],
+		"INPUT_PLACEHOLDER_TEXT_DEFAULT": ["", "", "#8f9097"],
+		"INTERACTIVE_ICON_DEFAULT": ["", "", "#abacb2"],
+		"INTERACTIVE_TEXT_DEFAULT": ["", "", "#abacb2"],
 		"MOBILE_ACTIONSHEET_BACKGROUND": ["", "", "#000000"],
+		"MOBILE_GUILDBAR_ICON_DEFAULT": ["", "", "#abacb2"],
+		"MOBILE_TEXT_HEADING_PRIMARY": ["", "", "#fbfbfb"],
+		"REDESIGN_CHANNEL_NAME_MUTED_TEXT": ["", "", "#96979e"],
+		"REDESIGN_CHANNEL_NAME_TEXT": ["", "", "#fbfbfb"],
 		"REDESIGN_INPUT_CONTROL_SELECTED": ["", "", "#a589ef"],
 		"SWITCH_BACKGROUND_SELECTED_DEFAULT": ["", "", "#a589ef"],
 		"TEXT_BRAND": ["", "", "#b3a2fc"],
+		"TEXT_DEFAULT": ["", "", "#efeff1"],
+		"TEXT_FEEDBACK_POSITIVE": ["", "", "#5eb479"],
 		"TEXT_LINK": ["", "", "#b3a2fc"],
+		"TEXT_MUTED": ["", "", "#96979e"],
+		"TEXT_STRONG": ["", "", "#fbfbfb"],
+		"TEXT_SUBTLE": ["", "", "#abacb2"],
 		"TOGGLEBUTTON_BORDER_ACTIVE": ["", "", "#b3a2fcd6"],
-		"TOGGLEBUTTON_BORDER_SELECTED": ["", "", "#b3a2fc"]
+		"TOGGLEBUTTON_BORDER_SELECTED": ["", "", "#b3a2fc"],
+		"USER_PROFILE_ABOUT_ME_HEADING_TEXT": ["", "", "#fbfbfb"]
 	},
 	"rawColors": {
-		"BLUE_NEW_45": "#a589ef"
+		"BLUE_NEW_45": "#a589ef",
+		"NEUTRAL_12": "#fbfbfb"
 	},
 	"spec": 2
 }
